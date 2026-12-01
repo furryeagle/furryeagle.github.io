@@ -1,0 +1,3 @@
+pypdf>=5.0
+PySide6>=6.6
+cryptography>=42   # 開啟 AES 加密的 PDF 需要
